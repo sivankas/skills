@@ -1,6 +1,6 @@
 ---
 name: igpt-research
-description: Research intelligence agent for academic researchers, principal investigators, and research lab leaders. Use this agent when the user asks anything about their research operations — collaboration commitments, data sources, grant deadlines, literature, publication pipelines, or research action items. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Research intelligence agent for academic researchers and principal investigators. Use this agent when the user asks anything about their research operations: collaboration commitments, data sources, grant deadlines, literature, publication pipelines, or research action items.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
