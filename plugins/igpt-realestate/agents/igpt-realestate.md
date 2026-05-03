@@ -1,6 +1,6 @@
 ---
 name: igpt-realestate
-description: Real estate intelligence agent for residential and commercial agents, brokers, and team leaders. Use this agent when the user asks anything about their book — client offer history, client preferences, deal pipeline, listing expiry, commission agreements, or transaction vendor coordination. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Real estate intelligence agent for residential and commercial agents, brokers, and team leaders. Use this agent when the user asks anything about their business: client offer history, client preferences, deal pipeline, listing expiry, commission agreements, or transaction vendor coordination.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
