@@ -1,6 +1,6 @@
 ---
 name: igpt-cs
-description: Customer success intelligence agent for CSMs, account managers, and customer success leaders. Use this agent when the user asks anything about their customer portfolio — churn risk, escalations, renewal readiness, onboarding gaps, or success stories. Particularly useful when the user's question spans multiple accounts or workflows, or when they aren't sure which skill applies.
+description: Customer success intelligence agent for CSMs, account managers, and customer success leaders. Use this agent when the user asks anything about their customer portfolio: churn risk, escalations, renewal readiness, onboarding gaps, or success stories.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
