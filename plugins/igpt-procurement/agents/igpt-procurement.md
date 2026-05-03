@@ -1,6 +1,6 @@
 ---
 name: igpt-procurement
-description: Procurement intelligence agent for procurement teams, category managers, and operators handling vendor relationships. Use this agent when the user asks anything about vendor commitments, contract renewals, purchase orders, pricing negotiations, supplier risk, or vendor escalations. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Procurement intelligence agent for procurement teams, category managers, and operators handling vendor relationships. Use this agent when the user asks anything about vendor commitments, contract renewals, purchase orders, pricing negotiations, supplier risk, or vendor escalations. For software license and IT vendor questions, the IT agent is the better fit.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
