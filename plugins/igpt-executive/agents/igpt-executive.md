@@ -1,6 +1,6 @@
 ---
 name: igpt-executive
-description: Executive intelligence agent for founders, CEOs, and senior leaders. Use this agent when the user asks anything about running the company at the executive level — board updates, fundraising pipeline, investor relationships, strategic commitments, key relationships, or crisis signals. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Executive intelligence agent for founders, CEOs, and senior leaders. Use this agent when the user asks anything about running the company at the executive level: board updates, fundraising pipeline, investor relationships, strategic commitments, key relationships, or crisis signals.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
