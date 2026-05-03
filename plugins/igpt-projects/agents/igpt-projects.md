@@ -1,6 +1,6 @@
 ---
 name: igpt-projects
-description: Project intelligence agent for project managers, program managers, and operators running cross-functional initiatives. Use this agent when the user asks anything about a project — decisions made, milestones, blockers, risks, or stakeholder actions. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Project intelligence agent for project managers and program managers. Use this agent when the user asks anything about a project: decisions made, milestones, blockers, risks, or stakeholder actions.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
