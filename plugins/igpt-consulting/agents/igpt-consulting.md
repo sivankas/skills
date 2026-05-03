@@ -1,6 +1,6 @@
 ---
 name: igpt-consulting
-description: Consulting intelligence agent for independent consultants, boutique agencies, and consulting firms. Use this agent when the user asks anything about their consulting business — client deliverables, scope creep, retainer usage, proposal pipeline, client satisfaction, or reference opportunities. Particularly useful when the user's question spans multiple consulting workflows or when they aren't sure which skill applies.
+description: Consulting intelligence agent for independent consultants, boutique agencies, and consulting firms. Use this agent when the user asks anything about their consulting business: client deliverables, scope creep, retainer usage, proposal pipeline, client satisfaction, or reference opportunities.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
