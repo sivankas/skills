@@ -1,6 +1,6 @@
 ---
 name: igpt-finance
-description: Finance intelligence agent for finance teams, controllers, bookkeepers, and individuals managing their own books. Use this agent when the user asks anything about money flowing through email — invoices, expenses, payments, subscriptions, vendor spend, or tax documents. Particularly useful when the user's question spans multiple finance workflows or when they aren't sure which skill applies.
+description: Finance intelligence agent for finance teams, controllers, bookkeepers, and individuals managing their own books. Use this agent when the user asks anything about money flowing through email: invoices, expenses, payments, subscriptions, vendor spend, or tax documents.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
