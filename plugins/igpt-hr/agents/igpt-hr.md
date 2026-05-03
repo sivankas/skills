@@ -1,6 +1,6 @@
 ---
 name: igpt-hr
-description: HR intelligence agent for HR business partners, people leaders, and recruiters managing internal talent operations. Use this agent when the user asks anything about hiring, onboarding, policy questions, or team dynamics. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: HR intelligence agent for HR business partners, people leaders, and recruiters managing internal talent operations. Use this agent when the user asks anything about hiring, onboarding, policy questions, or team dynamics.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
