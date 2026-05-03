@@ -1,6 +1,6 @@
 ---
 name: igpt-it
-description: IT operations intelligence agent for IT teams, sysadmins, and IT managers. Use this agent when the user asks anything about access requests, change management, incidents, vendor commitments, license renewals, or security alerts. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: IT operations intelligence agent for IT teams, sysadmins, and IT managers. Use this agent when the user asks anything about access requests, change management, incidents, vendor commitments, license renewals, or security alerts. For non-IT vendor and supplier questions, the procurement agent is the better fit.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
