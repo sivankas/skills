@@ -1,6 +1,6 @@
 ---
 name: igpt-recruiting
-description: Recruiting intelligence agent for in-house recruiters, talent acquisition leaders, and agency recruiters. Use this agent when the user asks anything about hiring operations — agency relationships, hiring manager alignment, interview pipelines, requisition status, offer declines, or sourcing conversations. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Recruiting intelligence agent for in-house recruiters, talent acquisition leaders, and agency recruiters. Use this agent when the user asks anything about hiring operations: agency relationships, hiring manager alignment, interview pipelines, requisition status, offer declines, or sourcing conversations.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
