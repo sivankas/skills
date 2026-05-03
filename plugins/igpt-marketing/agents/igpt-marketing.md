@@ -1,6 +1,6 @@
 ---
 name: igpt-marketing
-description: Marketing intelligence agent for marketing leaders, brand managers, and growth operators. Use this agent when the user asks anything about marketing operations — agency deliverables, brand mentions, campaign feedback, event action items, partnership pipeline, or press coverage. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Marketing intelligence agent for marketing leaders, brand managers, and growth operators. Use this agent when the user asks anything about marketing operations: agency deliverables, brand mentions, campaign feedback, event action items, partnership pipeline, or press coverage.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
