@@ -1,6 +1,6 @@
 ---
 name: igpt-sales
-description: Sales intelligence agent for account executives, sales leaders, and BDRs working active deals. Use this agent when the user asks anything about their pipeline — competitor signals, expansion opportunities, deal friction, open items, follow-ups, meeting prep, or matching past wins to new prospects. Particularly useful when the user's question spans multiple workflows or when they aren't sure which skill applies.
+description: Sales intelligence agent for account executives, sales leaders, and BDRs working active deals. Use this agent when the user asks anything about their pipeline: competitor signals, expansion opportunities, deal friction, open items, follow-ups, meeting prep, or matching past wins to new prospects.
 tools: mcp__igpt__ask, mcp__igpt__search
 metadata:
   version: 1.0.0
