@@ -325,18 +325,16 @@ A plain-language question becomes the right query against your email, returns ev
 
 ## Privacy and data flow
 
-**Your email stays with iGPT.** The plugin doesn't pipe raw email to Claude. You connect your email account to iGPT through OAuth (read-only); iGPT processes the email on its side; only the structured findings — never the raw inbox — reach Claude.
-
 **OAuth, not credentials.** No API keys, passwords, or access tokens are ever shared with the plugin or pasted into chat. Authentication happens through a standard OAuth flow in the browser.
 
-**Read-only.** The iGPT MCP only reads from your connected email. The skills are designed for analysis and synthesis — they never send email on your behalf.
+**Read-only.** The iGPT MCP only reads from your connected email. The skills are designed for analysis and synthesis: they never send email on your behalf.
 
-**Per-user authorization.** Each user installs and authorizes their own iGPT connection. Multi-user deployments preserve user-level access controls — no cross-user email leakage.
+**Per-user authorization.** Each user installs and authorizes their own iGPT connection. Multi-user deployments preserve user-level access controls: no cross-user email leakage.
 
 **Sensitive content care.** Several plugins enforce additional rules at the skill and agent layer:
 
 - `igpt-recruiting`: candidate names handled as sensitive data; hiring manager performance described as patterns, not character judgments.
-- `igpt-executive`: measured language for board / fundraising / settlement / compensation contexts; minimized raw quotation.
+- `igpt-executive`: measured language for board, fundraising, settlement, and compensation contexts; minimized raw quotation.
 
 See each plugin's `README.md` for the full set of role-specific guardrails.
 
