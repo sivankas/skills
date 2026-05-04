@@ -523,3 +523,7 @@ about":
 ## License
 
 MIT
+
+---
+
+⭐ Stars help others find this. Hit the button above.
