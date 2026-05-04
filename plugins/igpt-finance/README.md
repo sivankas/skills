@@ -517,3 +517,7 @@ in USD":
 ## License
 
 MIT
+
+---
+
+⭐ Stars help others find this. Hit the button above.
